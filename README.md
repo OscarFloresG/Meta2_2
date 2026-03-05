@@ -22,7 +22,7 @@ AppFooter: Pie de página dinámico que muestra datos personales y la fecha actu
 
 📸 Capturas de Pantalla
 Vista Principal (Picsum API)
-![Vista Principal](./capturas/principal.png)
+![Vista Principal](./capturas/principal1.png)
 
 Tabla de Perfil y Footer
 ![Vista Principal](./capturas/principal2.png)
